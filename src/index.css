@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+
+.font-signature {
+  font-family: 'Momo Signature', cursive;
+}
+
+/* Body font (Roboto) */
+.font-body {
+  font-family: 'Roboto', sans-serif;
+}
